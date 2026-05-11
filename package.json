@@ -1,0 +1,28 @@
+{
+  "name": "transium-discord-translator",
+  "version": "1.0.0",
+  "description": "Discord.js ve DeepL API ile bayrak reaksiyonu ve otomatik mesaj çevirisi yapan sade Discord botu.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "register-commands": "node src/registerCommands.js"
+  },
+  "keywords": [
+    "discord",
+    "discord.js",
+    "deepl",
+    "translation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@discordjs/rest": "^2.4.3",
+    "deepl-node": "^1.15.0",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
